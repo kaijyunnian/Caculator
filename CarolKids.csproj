@@ -12,6 +12,34 @@
     <Folder Include="Properties\" />
   </ItemGroup>
 
-  <ProjectExtensions><VisualStudio><UserProperties properties_4launchsettings_1json__JsonSchema="https://nitro.margelo.com/nitro.schema.json" /></VisualStudio></ProjectExtensions>
+  <ItemGroup>
+    <Content Include="bible_seed.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('bible_seed.json')" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="DRC\DRC.csproj" />
+    <ProjectReference Include="RPGGame\RPGGame.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="DRC\**" />
+    <Compile Remove="Form\**" />
+    <Compile Remove="RPGGame\**" />
+    <Content Remove="DRC\**" />
+    <Content Remove="Form\**" />
+    <Content Remove="RPGGame\**" />
+    <EmbeddedResource Remove="DRC\**" />
+    <EmbeddedResource Remove="Form\**" />
+    <EmbeddedResource Remove="RPGGame\**" />
+    <None Remove="DRC\**" />
+    <None Remove="Form\**" />
+    <None Remove="RPGGame\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="RPGGame\Forms\BattleAnimator.cs" />
+  </ItemGroup>
+
+  <ProjectExtensions><VisualStudio><UserProperties /></VisualStudio></ProjectExtensions>
 
 </Project>
