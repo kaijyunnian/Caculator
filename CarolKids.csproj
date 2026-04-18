@@ -18,7 +18,6 @@
 
   <ItemGroup>
     <ProjectReference Include="DRC\DRC.csproj" />
-    <ProjectReference Include="RPGGame\RPGGame.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -100,10 +100,7 @@ namespace CarolKids
 
         private void BtnRpg_Click(object? sender, EventArgs e)
         {
-            var form = new RPGGame.Forms.GameForm();
-            form.FormClosed += (_, _) => Show();
-            Hide();
-            form.Show();
+            MessageBox.Show("RPGGame 模組目前無法使用。", "提示", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
     }
 }
