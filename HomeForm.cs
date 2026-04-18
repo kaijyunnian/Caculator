@@ -102,5 +102,13 @@ namespace CarolKids
         {
             MessageBox.Show("RPGGame 模組目前無法使用。", "提示", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
+
+        private void BtnDrift_Click(object? sender, EventArgs e)
+        {
+            var form = new DriftRacingForm();
+            form.FormClosed += (_, _) => Show();
+            Hide();
+            form.Show();
+        }
     }
 }

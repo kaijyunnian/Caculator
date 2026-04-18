@@ -77,6 +77,7 @@ namespace CarolKids
             py = MakeScrollBtn(py, "\U0001F52B  FPS \u5C04\u64CA\u904A\u6232", Color.FromArgb(198, 40, 40), BtnFps_Click);
             py = MakeScrollBtn(py, "\U0001F9E9  \u8FF7\u5BAE\u904A\u6232 (10\u95DC)", Color.FromArgb(81, 45, 168), BtnMaze_Click);
             py = MakeScrollBtn(py, "\u2694\uFE0F  \u6253\u602A\u7DF4\u7B49 RPG", Color.FromArgb(180, 60, 60), BtnRpg_Click);
+            py = MakeScrollBtn(py, "\U0001F3CE\uFE0F  \u8CFD\u8ECA\u7529\u5C3E\u904A\u6232", Color.FromArgb(0, 100, 180), BtnDrift_Click);
 
             // Footer
             _contentPanel.Controls.Add(new Label
